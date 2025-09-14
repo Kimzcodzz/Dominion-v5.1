@@ -1,0 +1,205 @@
+[
+  {
+    "sprint": "Sprint 1 (Weeks 1\u20132): Foundations",
+    "task": "Freeze PRDs & acceptance checklists (Credit, Tax, Auto)",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 1 (Weeks 1\u20132): Foundations",
+    "task": "Apply brand tokens + shadcn theme",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 1 (Weeks 1\u20132): Foundations",
+    "task": "Wire email templates",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 1 (Weeks 1\u20132): Foundations",
+    "task": "Finalize DB schema + seeds + fixtures",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 1 (Weeks 1\u20132): Foundations",
+    "task": "Boot staging env with demo data",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "Enable Stripe billing + webhook",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "Enable S3/R2 presign uploads",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "Enforce Upstash rate-limits",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "Add 2FA step-up for admins",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "Enable audit logs",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 2 (Weeks 3\u20134): Core Product",
+    "task": "QA matrix + E2E smoke green",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 3 (Weeks 5\u20136): AI Excellence",
+    "task": "Tune AI router for domain tasks",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 3 (Weeks 5\u20136): AI Excellence",
+    "task": "Finalize per-plan allow-lists",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 3 (Weeks 5\u20136): AI Excellence",
+    "task": "Validate usage dashboards + budget alerts",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 3 (Weeks 5\u20136): AI Excellence",
+    "task": "Refine Ask AI drawer per module",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 3 (Weeks 5\u20136): AI Excellence",
+    "task": "Wire analytics events to PostHog/Mixpanel",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 4 (Weeks 7\u20138): Integrations & Hardening",
+    "task": "Exercise vendor simulate endpoints (CrossLink, e-OSCAR, Refund Bank, Auctions)",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 4 (Weeks 7\u20138): Integrations & Hardening",
+    "task": "Establish load test baselines",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 4 (Weeks 7\u20138): Integrations & Hardening",
+    "task": "Conduct security review & PII redaction check",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 4 (Weeks 7\u20138): Integrations & Hardening",
+    "task": "Write Dev Quickstart, Admin Guide, API Guide",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Sprint 4 (Weeks 7\u20138): Integrations & Hardening",
+    "task": "Accessibility pass",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 9: Release Candidate",
+    "task": "Bug fix sprint",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 9: Release Candidate",
+    "task": "Dry-run deploy to staging",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 9: Release Candidate",
+    "task": "Run smoke tests + manual checklist",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 9: Release Candidate",
+    "task": "Cut RC tag & sign off",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 10: Launch",
+    "task": "Prod deploy (Vercel + DB migrate)",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 10: Launch",
+    "task": "Run smoke tests against prod BASE URL",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 10: Launch",
+    "task": "Go-live comms + on-call coverage",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  },
+  {
+    "sprint": "Week 10: Launch",
+    "task": "Post-launch check-in + incident readiness",
+    "status": "Todo",
+    "assignee": null,
+    "priority": "Medium"
+  }
+]

@@ -1,0 +1,30 @@
+Sprint,Task,Status,Assignee,Priority
+Sprint 1 (Weeks 1–2): Foundations,"Freeze PRDs & acceptance checklists (Credit, Tax, Auto)",Todo,,Medium
+Sprint 1 (Weeks 1–2): Foundations,Apply brand tokens + shadcn theme,Todo,,Medium
+Sprint 1 (Weeks 1–2): Foundations,Wire email templates,Todo,,Medium
+Sprint 1 (Weeks 1–2): Foundations,Finalize DB schema + seeds + fixtures,Todo,,Medium
+Sprint 1 (Weeks 1–2): Foundations,Boot staging env with demo data,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,Enable Stripe billing + webhook,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,Enable S3/R2 presign uploads,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,Enforce Upstash rate-limits,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,Add 2FA step-up for admins,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,Enable audit logs,Todo,,Medium
+Sprint 2 (Weeks 3–4): Core Product,QA matrix + E2E smoke green,Todo,,Medium
+Sprint 3 (Weeks 5–6): AI Excellence,Tune AI router for domain tasks,Todo,,Medium
+Sprint 3 (Weeks 5–6): AI Excellence,Finalize per-plan allow-lists,Todo,,Medium
+Sprint 3 (Weeks 5–6): AI Excellence,Validate usage dashboards + budget alerts,Todo,,Medium
+Sprint 3 (Weeks 5–6): AI Excellence,Refine Ask AI drawer per module,Todo,,Medium
+Sprint 3 (Weeks 5–6): AI Excellence,Wire analytics events to PostHog/Mixpanel,Todo,,Medium
+Sprint 4 (Weeks 7–8): Integrations & Hardening,"Exercise vendor simulate endpoints (CrossLink, e-OSCAR, Refund Bank, Auctions)",Todo,,Medium
+Sprint 4 (Weeks 7–8): Integrations & Hardening,Establish load test baselines,Todo,,Medium
+Sprint 4 (Weeks 7–8): Integrations & Hardening,Conduct security review & PII redaction check,Todo,,Medium
+Sprint 4 (Weeks 7–8): Integrations & Hardening,"Write Dev Quickstart, Admin Guide, API Guide",Todo,,Medium
+Sprint 4 (Weeks 7–8): Integrations & Hardening,Accessibility pass,Todo,,Medium
+Week 9: Release Candidate,Bug fix sprint,Todo,,Medium
+Week 9: Release Candidate,Dry-run deploy to staging,Todo,,Medium
+Week 9: Release Candidate,Run smoke tests + manual checklist,Todo,,Medium
+Week 9: Release Candidate,Cut RC tag & sign off,Todo,,Medium
+Week 10: Launch,Prod deploy (Vercel + DB migrate),Todo,,Medium
+Week 10: Launch,Run smoke tests against prod BASE URL,Todo,,Medium
+Week 10: Launch,Go-live comms + on-call coverage,Todo,,Medium
+Week 10: Launch,Post-launch check-in + incident readiness,Todo,,Medium
